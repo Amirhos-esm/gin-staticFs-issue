@@ -1,0 +1,35 @@
+curl -I "http://localhost:20000/gin-static/"
+
+HTTP/1.1 200 OK
+Accept-Ranges: bytes
+Content-Length: 70
+Content-Type: text/html; charset=utf-8
+Last-Modified: Tue, 06 Jan 2026 06:02:08 GMT
+Date: Tue, 06 Jan 2026 06:11:47 GMT
+
+
+curl -I "http://localhost:20000/gin-staticfs/"
+
+HTTP/1.1 200 OK
+Accept-Ranges: bytes
+Content-Length: 70
+Content-Type: text/html; charset=utf-8
+Last-Modified: Tue, 06 Jan 2026 06:02:08 GMT
+Date: Tue, 06 Jan 2026 06:11:47 GMT
+
+
+
+curl -I "http://localhost:20000/gin-static/folder/"
+
+HTTP/1.1 200 OK
+Accept-Ranges: bytes
+Content-Length: 70
+Content-Type: text/html; charset=utf-8
+Last-Modified: Tue, 06 Jan 2026 06:01:59 GMT
+Date: Tue, 06 Jan 2026 06:13:14 GMT
+
+
+curl -I "http://localhost:20000/gin-staticfs/folder/"
+
+HTTP/1.1 404 Not Found
+Date: Tue, 06 Jan 2026 06:13:23 GMT
